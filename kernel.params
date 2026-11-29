@@ -1,0 +1,2 @@
+# SigmaOS kernel boot parameters for Arch-based distributions
+root=UUID=__ROOT_UUID__ rw quiet splash
