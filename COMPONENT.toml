@@ -9,7 +9,7 @@ version = "6.6.7"
 format = "arch-pkg"
 id = "sigmaos-kernel-arch"
 license = "GPL-3.0-or-later"
-description = "Arch Linux kernel meta‑component for SigmaOS. Installs linux from the [core] repository and applies the default Arch boot‑parameters.""
+description = "Arch Linux kernel meta‑component for SigmaOS. Installs linux from the [core] repository and applies the default Arch boot‑parameters."
 
 [component.metadata]
 category = "sigmaos"
