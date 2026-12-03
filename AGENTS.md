@@ -1,6 +1,6 @@
-# AGENTS — SigmaOS-kernel-arch
+# AGENTS — SigmaOS-kernel-vanilla
 
-SigmaOS component: **SigmaOS-kernel-arch**.
+SigmaOS component: **SigmaOS-kernel-vanilla**.
 
 Automated agents working on this component must:
 - Maintain `#![forbid(unsafe_code)]` where applicable (except low-level kernel/MM/driver modules).

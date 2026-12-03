@@ -1,10 +1,10 @@
-# SigmaOS-kernel-arch
+# SigmaOS-kernel-vanilla
 
-arch-inspired Linux kernel configuration for SigmaOS.
+sigmaos-inspired Linux kernel configuration for SigmaOS.
 
 ## Overview
 
-Provides a comprehensive kernel configuration optimized for arch-based systems. Includes security hardening, performance tuning, and arch-specific optimizations.
+Provides a comprehensive kernel configuration optimized for sigmaos-based systems. Includes security hardening, performance tuning, and sigmaos-specific optimizations.
 
 ## Features
 
@@ -12,7 +12,7 @@ Provides a comprehensive kernel configuration optimized for arch-based systems. 
 - **Performance tuning**: PREEMPT_DYNAMIC, CPU_FREQ governors, SLUB allocator
 - **Filesystem support**: BTRFS, EXT4, XFS, ZFS
 - **Hardware support**: GPU drivers, network drivers, storage controllers
-- **arch optimizations**: Distro-specific kernel parameters
+- **sigmaos optimizations**: Distro-specific kernel parameters
 
 ## Configuration
 
